@@ -1,0 +1,2 @@
+[functions.google-form-submission]
+verify_jwt = false
